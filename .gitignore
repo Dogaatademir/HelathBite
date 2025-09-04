@@ -9,14 +9,12 @@
 *.suo
 *.sln.docstates
 
-# Paket / cache klasörleri (yanlışlıkla eklenmiş olabilir)
+# NuGet cache ve yanlış yollar
 .nuget/
 **/$HOME/.nuget/
 
-# Günlük/çöp
-*.log
-
-# IDE
+# IDE ve log
 .vs/
 .idea/
 *.swp
+*.log
