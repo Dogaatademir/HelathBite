@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HealthBite", "HealthBite\HealthBite.csproj", "{39D8902E-A06B-4BC1-A8FD-68E7CBCE7B8A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{39D8902E-A06B-4BC1-A8FD-68E7CBCE7B8A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39D8902E-A06B-4BC1-A8FD-68E7CBCE7B8A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39D8902E-A06B-4BC1-A8FD-68E7CBCE7B8A}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{39D8902E-A06B-4BC1-A8FD-68E7CBCE7B8A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39D8902E-A06B-4BC1-A8FD-68E7CBCE7B8A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E403DA50-4C0B-418C-B35B-F2B7E2E8F986}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Microcharts.Maui</id>
+    <version>1.0.0</version>
+    <authors>Microcharts Team</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <readme>README.md</readme>
+    <projectUrl>https://github.com/microcharts-dotnet/Microcharts</projectUrl>
+    <description>Simple, cross-platform chart library for .NET MAUI.</description>
+    <copyright>© 2023 Microcharts Team</copyright>
+    <tags>maui dotnet chart skia skiasharp</tags>
+    <repository url="https://github.com/microcharts-dotnet/Microcharts.git" />
+    <dependencies>
+      <group targetFramework="net6.0-android31.0">
+        <dependency id="SkiaSharp.Views.Maui.Controls" version="2.88.3" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0-ios16.1">
+        <dependency id="SkiaSharp.Views.Maui.Controls" version="2.88.3" exclude="Build,Analyzers" />
+        <dependency id="System.Runtime.InteropServices.NFloat.Internal" version="6.0.1" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0-maccatalyst16.1">
+        <dependency id="SkiaSharp.Views.Maui.Controls" version="2.88.3" exclude="Build,Analyzers" />
+        <dependency id="System.Runtime.InteropServices.NFloat.Internal" version="6.0.1" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0-windows10.0.19041">
+        <dependency id="SkiaSharp.Views.Maui.Controls" version="2.88.3" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

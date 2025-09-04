@@ -1,0 +1,1318 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Microcharts.Maui</name>
+    </assembly>
+    <members>
+        <member name="T:Microcharts.Abstracts.ITimer">
+            <summary>
+            A repeated timer.
+            </summary>
+        </member>
+        <member name="M:Microcharts.Abstracts.ITimer.Start(System.TimeSpan,System.Func{System.Boolean})">
+            <summary>
+            Start the timer and triggers the step action every elapsed interval, until false is returned.
+            </summary>
+            <param name="interval">The intervalle between steps.</param>
+            <param name="step">An action executed every step. It should return false when finished.</param>
+        </member>
+        <member name="T:Microcharts.ChartEntry">
+            <summary>
+            A data entry for a chart.
+            </summary>
+        </member>
+        <member name="M:Microcharts.ChartEntry.#ctor(System.Nullable{System.Single})">
+            <summary>
+            Initializes a new instance of the <see cref="T:Microcharts.ChartEntry"/> class.
+            </summary>
+            <param name="value">The entry value.</param>
+        </member>
+        <member name="P:Microcharts.ChartEntry.Value">
+            <summary>
+            Gets the value.
+            </summary>
+            <value>The value.</value>
+        </member>
+        <member name="P:Microcharts.ChartEntry.Label">
+            <summary>
+            Gets or sets the caption label.
+            </summary>
+            <value>The label.</value>
+        </member>
+        <member name="P:Microcharts.ChartEntry.ValueLabel">
+            <summary>
+            Gets or sets the label associated to the value.
+            </summary>
+            <value>The value label.</value>
+        </member>
+        <member name="P:Microcharts.ChartEntry.Color">
+            <summary>
+            Gets or sets the color of the fill.
+            </summary>
+            <value>The color of the fill.</value>
+        </member>
+        <member name="P:Microcharts.ChartEntry.OtherColor">
+            <summary>
+            Gets or sets the color of the rest part
+            </summary>
+            <value>The color of the rest part.</value>
+        </member>
+        <member name="P:Microcharts.ChartEntry.TextColor">
+            <summary>
+            Gets or sets the color of the text (for the caption label).
+            </summary>
+            <value>The color of the text.</value>
+        </member>
+        <member name="P:Microcharts.ChartEntry.ValueLabelColor">
+            <summary>
+            Gets or sets the color of the value label
+            </summary>
+            <value>The color of the value label.</value>
+        </member>
+        <member name="T:Microcharts.ChartSerie">
+            <summary>
+            A serie of data entries for chart
+            </summary>
+        </member>
+        <member name="P:Microcharts.ChartSerie.Name">
+            <summary>
+            Gets or sets the name of the serie
+            </summary>
+            <value>Name of the serie</value>
+        </member>
+        <member name="P:Microcharts.ChartSerie.Color">
+            <summary>
+            Gets or sets the color of the fill
+            </summary>
+            <value>The color of the fill.</value>
+        </member>
+        <member name="P:Microcharts.ChartSerie.OtherColor">
+            <summary>
+            Gets or sets the color of the rest part
+            </summary>
+            <value>The color of the rest part.</value>
+        </member>
+        <member name="P:Microcharts.ChartSerie.Entries">
+            <summary>
+            Gets or sets the entries value for the serie 
+            </summary>
+        </member>
+        <member name="T:Microcharts.AxisBasedChart">
+            <summary>
+            Base chart for Series chart based on Axis work
+            </summary>
+        </member>
+        <member name="M:Microcharts.AxisBasedChart.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Microcharts.AxisBasedChart"/> class.
+            </summary>
+        </member>
+        <member name="M:Microcharts.AxisBasedChart.GenerateDefaultSerie(System.Collections.Generic.IEnumerable{Microcharts.ChartEntry})">
+            <inheritdoc />
+        </member>
+        <member name="M:Microcharts.AxisBasedChart.OnLabelTextSizeChanged">
+            <inheritdoc />
+        </member>
+        <member name="P:Microcharts.AxisBasedChart.LegendOption">
+            <summary>
+            Get or sets the legend option for the chart
+            </summary>
+            <value>The legend option</value>
+        </member>
+        <member name="P:Microcharts.AxisBasedChart.LabelOrientation">
+            <summary>
+            Gets or sets the text orientation of labels.
+            </summary>
+            <value>The label orientation.</value>
+        </member>
+        <member name="P:Microcharts.AxisBasedChart.ValueLabelOrientation">
+            <summary>
+            Gets or sets the text orientation of value labels.
+            </summary>
+            <value>The label orientation.</value>
+        </member>
+        <member name="P:Microcharts.AxisBasedChart.ValueLabelTextSize">
+            <summary>
+            Gets or sets the text size of the value labels.
+            </summary>
+            <value>The size of the value label text.</value>
+        </member>
+        <member name="P:Microcharts.AxisBasedChart.ValueLabelOption">
+            <summary>
+            Gets or sets the value label layout option
+            </summary>
+            <remarks>Default is <seealso cref="T:Microcharts.ValueLabelOption.TopOfChart"/></remarks>
+            <value>The layout option of value labels</value>
+        </member>
+        <member name="P:Microcharts.AxisBasedChart.SerieLabelTextSize">
+            <summary>
+            Gets or sets the text size of the serie labels.
+            </summary>
+            <value>The size of the serie label text.</value>
+        </member>
+        <member name="P:Microcharts.AxisBasedChart.ShowYAxisText">
+            <summary>
+            Show Y Axis Text?
+            </summary>
+        </member>
+        <member name="P:Microcharts.AxisBasedChart.ShowYAxisLines">
+            <summary>
+            Show Y Axis Lines?
+            </summary>
+        </member>
+        <member name="P:Microcharts.AxisBasedChart.YAxisMaxTicks">
+            <summary>
+            Y Axis Max Ticks
+            </summary>
+        </member>
+        <member name="P:Microcharts.AxisBasedChart.YAxisPosition">
+            <summary>
+            Y Axis Position
+            </summary>
+        </member>
+        <member name="P:Microcharts.AxisBasedChart.YAxisTextPaint">
+            <summary>
+            Y Axis Paint
+            </summary>
+        </member>
+        <member name="P:Microcharts.AxisBasedChart.YAxisLinesPaint">
+            <summary>
+            Y Axis Paint
+            </summary>
+        </member>
+        <member name="M:Microcharts.AxisBasedChart.DrawContent(SkiaSharp.SKCanvas,System.Int32,System.Int32)">
+            <summary>
+            Draws the content of the chart onto the specified canvas.
+            </summary>
+            <param name="canvas">The output canvas.</param>
+            <param name="width">The width of the chart.</param>
+            <param name="height">The height of the chart.</param>
+        </member>
+        <member name="M:Microcharts.AxisBasedChart.CalculateHeaderHeight(System.Collections.Generic.Dictionary{Microcharts.ChartEntry,SkiaSharp.SKRect})">
+            <summary>
+            Calculate the header height to take care of the value label size display
+            </summary>
+            <param name="valueLabelSizes"></param>
+            <returns>The calculated header height</returns>
+        </member>
+        <member name="M:Microcharts.AxisBasedChart.DrawValueLabel(SkiaSharp.SKCanvas,System.Collections.Generic.Dictionary{Microcharts.ChartEntry,SkiaSharp.SKRect},System.Single,SkiaSharp.SKSize,SkiaSharp.SKSize,Microcharts.ChartEntry,System.Single,System.Single,System.Single,System.Single)">
+            <summary>
+            Draw the value label of the corresponding entry on the canvas
+            </summary>
+            <param name="canvas"></param>
+            <param name="valueLabelSizes"></param>
+            <param name="headerWithLegendHeight"></param>
+            <param name="itemSize"></param>
+            <param name="barSize"></param>
+            <param name="entry"></param>
+            <param name="barX"></param>
+            <param name="barY"></param>
+            <param name="itemX"></param>
+            <param name="origin"></param>
+        </member>
+        <member name="M:Microcharts.AxisBasedChart.OnDrawContentEnd(SkiaSharp.SKCanvas,SkiaSharp.SKSize,System.Single,System.Collections.Generic.Dictionary{Microcharts.ChartEntry,SkiaSharp.SKRect})">
+            <summary>
+            Method executed after the DrawContent parts
+            </summary>
+            <remarks>Usable by children to draw others contents on the canvas</remarks>
+            <param name="canvas">canvas of the chart</param>
+            <param name="itemSize">size of an item (per label)</param>
+            <param name="origin">the calculated y origin</param>
+            <param name="valueLabelSizes">Value label size by entry</param>
+        </member>
+        <member name="M:Microcharts.AxisBasedChart.DrawBar(Microcharts.ChartSerie,SkiaSharp.SKCanvas,System.Single,System.Single,SkiaSharp.SKSize,SkiaSharp.SKSize,System.Single,System.Single,System.Single,SkiaSharp.SKColor)">
+            <summary>
+            Draw bar (or point) item of an entry
+            </summary>
+            <param name="serie"></param>
+            <param name="canvas"></param>
+            <param name="headerHeight"></param>
+            <param name="itemX"></param>
+            <param name="itemSize"></param>
+            <param name="barSize"></param>
+            <param name="origin"></param>
+            <param name="barX"></param>
+            <param name="barY"></param>
+            <param name="color"></param>
+        </member>
+        <member name="M:Microcharts.AxisBasedChart.DrawNullPoint(Microcharts.ChartSerie,SkiaSharp.SKCanvas)">
+            <summary>
+            Called during the draw cycle when encountering a point with a null value
+            </summary>
+        </member>
+        <member name="M:Microcharts.AxisBasedChart.DrawBarArea(SkiaSharp.SKCanvas,System.Single,SkiaSharp.SKSize,SkiaSharp.SKSize,SkiaSharp.SKColor,SkiaSharp.SKColor,System.Single,System.Single,System.Single,System.Single)">
+            <summary>
+            Draw bar (or point) area of an entry
+            </summary>
+            <param name="canvas"></param>
+            <param name="headerHeight"></param>
+            <param name="itemSize"></param>
+            <param name="barSize"></param>
+            <param name="color"></param>
+            <param name="otherColor"></param>
+            <param name="origin"></param>
+            <param name="value"></param>
+            <param name="barX"></param>
+            <param name="barY"></param>
+        </member>
+        <member name="T:Microcharts.BarChart">
+             <summary>
+             ![chart](../images/BarSeries.png)
+            
+             A grouped bar chart.
+             </summary>
+        </member>
+        <member name="M:Microcharts.BarChart.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Microcharts.BarSeriesChart"/> class.
+            </summary>
+        </member>
+        <member name="P:Microcharts.BarChart.BarAreaAlpha">
+            <summary>
+            Gets or sets the bar background area alpha.
+            </summary>
+            <value>The bar area alpha.</value>
+        </member>
+        <member name="P:Microcharts.BarChart.MinBarHeight">
+            <summary>
+            Get or sets the minimum height for a bar
+            </summary>
+            <value>The minium height of a bar.</value>
+        </member>
+        <member name="P:Microcharts.BarChart.CornerRadius">
+            <summary>
+            Get or sets the corner radius for a bar
+            </summary>
+            <value>The corner radius of a bar.</value>
+        </member>
+        <member name="M:Microcharts.BarChart.CalculateHeaderHeight(System.Collections.Generic.Dictionary{Microcharts.ChartEntry,SkiaSharp.SKRect})">
+            <inheritdoc/>
+        </member>
+        <member name="M:Microcharts.BarChart.DrawValueLabel(SkiaSharp.SKCanvas,System.Collections.Generic.Dictionary{Microcharts.ChartEntry,SkiaSharp.SKRect},System.Single,SkiaSharp.SKSize,SkiaSharp.SKSize,Microcharts.ChartEntry,System.Single,System.Single,System.Single,System.Single)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Microcharts.BarChart.DrawBar(Microcharts.ChartSerie,SkiaSharp.SKCanvas,System.Single,System.Single,SkiaSharp.SKSize,SkiaSharp.SKSize,System.Single,System.Single,System.Single,SkiaSharp.SKColor)">
+            <inheritdoc />
+        </member>
+        <member name="M:Microcharts.BarChart.DrawBarArea(SkiaSharp.SKCanvas,System.Single,SkiaSharp.SKSize,SkiaSharp.SKSize,SkiaSharp.SKColor,SkiaSharp.SKColor,System.Single,System.Single,System.Single,System.Single)">
+            <inheritdoc />
+        </member>
+        <member name="T:Microcharts.Chart">
+            <summary>
+            A chart.
+            </summary>
+        </member>
+        <member name="F:Microcharts.Chart.entries">
+            <summary>
+            IEnumerable of <seealso cref="T:Microcharts.ChartEntry" /> corresponding of Entries of the chart.
+            </summary>
+        </member>
+        <member name="M:Microcharts.Chart.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Microcharts.Chart"/> class.
+            </summary>
+        </member>
+        <member name="E:Microcharts.Chart.PropertyChanged">
+            <summary>
+            Occurs when property changed.
+            </summary>
+        </member>
+        <member name="E:Microcharts.Chart.Invalidated">
+            <summary>
+            Occurs when the chart is invalidated.
+            </summary>
+        </member>
+        <member name="P:Microcharts.Chart.IsAnimated">
+            <summary>
+            Gets or sets a value indicating whether this <see cref="T:Microcharts.Chart"/> is animated when entries change.
+            </summary>
+            <value><c>true</c> if is animated; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Microcharts.Chart.IsAnimating">
+            <summary>
+            Gets a value indicating whether this <see cref="T:Microcharts.Chart"/> is currently animating.
+            </summary>
+            <value><c>true</c> if is animating; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Microcharts.Chart.AnimationDuration">
+            <summary>
+            Gets or sets the duration of the animation.
+            </summary>
+            <value>The duration of the animation.</value>
+        </member>
+        <member name="P:Microcharts.Chart.Margin">
+            <summary>
+            Gets or sets the global margin.
+            </summary>
+            <value>The margin.</value>
+        </member>
+        <member name="P:Microcharts.Chart.AnimationProgress">
+            <summary>
+            Gets or sets the animation progress.
+            </summary>
+            <value>The animation progress.</value>
+        </member>
+        <member name="P:Microcharts.Chart.LabelTextSize">
+            <summary>
+            Gets or sets the text size of the labels.
+            </summary>
+            <value>The size of the label text.</value>
+        </member>
+        <member name="M:Microcharts.Chart.OnLabelTextSizeChanged">
+            <summary>
+            Method call when LabelTextSizeChanged
+            </summary>
+        </member>
+        <member name="P:Microcharts.Chart.Typeface">
+            <summary>
+            Typeface for labels
+            </summary>
+        </member>
+        <member name="P:Microcharts.Chart.BackgroundColor">
+            <summary>
+            Gets or sets the color of the chart background.
+            </summary>
+            <value>The color of the background.</value>
+        </member>
+        <member name="P:Microcharts.Chart.LabelColor">
+            <summary>
+            Gets or sets the color of the labels.
+            </summary>
+            <value>The color of the labels.</value>
+        </member>
+        <member name="P:Microcharts.Chart.MinValue">
+            <summary>
+            Gets or sets the minimum value from entries. If not defined, it will be the minimum between zero and the
+            minimal entry value.
+            </summary>
+            <value>The minimum value.</value>
+        </member>
+        <member name="P:Microcharts.Chart.MaxValue">
+            <summary>
+            Gets or sets the maximum value from entries. If not defined, it will be the maximum between zero and the
+            maximum entry value.
+            </summary>
+            <value>The minimum value.</value>
+        </member>
+        <member name="P:Microcharts.Chart.ValueRange">
+            <summary>
+            Value range of the chart entries
+            </summary>
+        </member>
+        <member name="P:Microcharts.Chart.DrawDebugRectangles">
+            <summary>
+            Gets or sets a value whether debug rectangles should be drawn.
+            </summary>
+        </member>
+        <member name="P:Microcharts.Chart.InternalMinValue">
+            <summary>
+            Gets or sets the internal minimum value (that can be null).
+            </summary>
+            <value>The internal minimum value.</value>
+        </member>
+        <member name="P:Microcharts.Chart.InternalMaxValue">
+            <summary>
+            Gets or sets the internal max value (that can be null).
+            </summary>
+            <value>The internal max value.</value>
+        </member>
+        <member name="P:Microcharts.Chart.DrawableChartArea">
+            <summary>
+            Gets the drawable chart area (is set <see cref="M:Microcharts.Chart.DrawCaptionElements(SkiaSharp.SKCanvas,System.Int32,System.Int32,System.Collections.Generic.List{Microcharts.ChartEntry},System.Boolean,System.Boolean)"/>).
+            This is the total chart size minus the area allocated by caption elements.
+            </summary>
+        </member>
+        <member name="M:Microcharts.Chart.Draw(SkiaSharp.SKCanvas,System.Int32,System.Int32)">
+            <summary>
+            Draw the  graph onto the specified canvas.
+            </summary>
+            <param name="canvas">The canvas.</param>
+            <param name="width">The width.</param>
+            <param name="height">The height.</param>
+        </member>
+        <member name="M:Microcharts.Chart.DrawContent(SkiaSharp.SKCanvas,System.Int32,System.Int32)">
+            <summary>
+            Draws the chart content.
+            </summary>
+            <param name="canvas">The canvas.</param>
+            <param name="width">The width.</param>
+            <param name="height">The height.</param>
+        </member>
+        <member name="M:Microcharts.Chart.DrawCaptionElements(SkiaSharp.SKCanvas,System.Int32,System.Int32,System.Collections.Generic.List{Microcharts.ChartEntry},System.Boolean,System.Boolean)">
+            <summary>
+            Draws caption elements on the right or left side of the chart.
+            </summary>
+            <param name="canvas">The canvas.</param>
+            <param name="width">The width.</param>
+            <param name="height">The height.</param>
+            <param name="entries">The entries.</param>
+            <param name="isLeft">If set to <c>true</c> is left.</param>
+            <param name="isGraphCentered">Should the chart in the center always?</param>
+        </member>
+        <member name="M:Microcharts.Chart.OnPropertyChanged(System.Object,System.ComponentModel.PropertyChangedEventArgs)">
+            <summary>
+            Invoked whenever a property changed.
+            </summary>
+            <param name="sender">Sender.</param>
+            <param name="e">E.</param>
+        </member>
+        <member name="M:Microcharts.Chart.Invalidate">
+            <summary>
+            Invalidate the chart.
+            </summary>
+        </member>
+        <member name="M:Microcharts.Chart.PlanifyInvalidate">
+            <summary>
+            Planifies the invalidation.
+            </summary>
+        </member>
+        <member name="M:Microcharts.Chart.ObserveInvalidate``1(``0,System.Action{``0})">
+            <summary>
+            Adds a weak event handler to observe invalidate changes.
+            </summary>
+            <param name="target">The target instance.</param>
+            <param name="onInvalidate">Callback when chart is invalidated.</param>
+            <typeparam name="TTarget">The target subsriber type.</typeparam>
+        </member>
+        <member name="M:Microcharts.Chart.AnimateAsync(System.Boolean,System.Threading.CancellationToken)">
+            <summary>
+            Animates the view.
+            </summary>
+            <returns>The async.</returns>
+            <param name="entrance">If set to <c>true</c> entrance.</param>
+            <param name="token">Token.</param>
+        </member>
+        <member name="M:Microcharts.Chart.UpdateEntries(System.Collections.Generic.IEnumerable{Microcharts.ChartEntry})">
+            <summary>
+            Base method of the generation items on entries changed
+            </summary>
+            <param name="value"></param>
+        </member>
+        <member name="M:Microcharts.Chart.RaisePropertyChanged(System.String)">
+            <summary>
+            Raises the property change.
+            </summary>
+            <param name="property">The property name.</param>
+        </member>
+        <member name="M:Microcharts.Chart.Set``1(``0@,``0,System.String)">
+            <summary>
+            Set the specified field and raise a property change if new value is different.
+            </summary>
+            <returns>The set.</returns>
+            <param name="field">The field reference.</param>
+            <param name="value">The new value.</param>
+            <param name="property">The property name.</param>
+            <typeparam name="T">The 1st type parameter.</typeparam>
+        </member>
+        <member name="T:Microcharts.DonutChart">
+             <summary>
+             ![chart](../images/Donut.png)
+            
+             A donut chart.
+             </summary>
+        </member>
+        <member name="P:Microcharts.DonutChart.HoleRadius">
+            <summary>
+            Gets or sets the radius of the hole in the center of the chart.
+            </summary>
+            <value>The hole radius.</value>
+        </member>
+        <member name="P:Microcharts.DonutChart.LabelMode">
+            <summary>
+            Gets or sets a value whether the caption elements should all reside on the right side.
+            </summary>
+        </member>
+        <member name="P:Microcharts.DonutChart.GraphPosition">
+            <summary>
+            Gets or sets whether the graph should be drawn in the center or automatically fill the space.
+            </summary>
+        </member>
+        <member name="T:Microcharts.HalfRadialGaugeChart">
+             <summary>
+             ![chart](../images/HalfRadialGauge.png)
+            
+             Radial gauge chart.
+             </summary>
+        </member>
+        <member name="P:Microcharts.HalfRadialGaugeChart.LineSize">
+            <summary>
+            Gets or sets the size of each gauge. If negative, then its will be calculated from the available space.
+            </summary>
+            <value>The size of the line.</value>
+        </member>
+        <member name="P:Microcharts.HalfRadialGaugeChart.LineAreaAlpha">
+            <summary>
+            Gets or sets the gauge background area alpha.
+            </summary>
+            <value>The line area alpha.</value>
+        </member>
+        <member name="P:Microcharts.HalfRadialGaugeChart.StartAngle">
+            <summary>
+            Gets or sets the start angle.
+            </summary>
+            <value>The start angle.</value>
+        </member>
+        <member name="P:Microcharts.HalfRadialGaugeChart.ValueRange">
+            <inheritdoc />
+        </member>
+        <member name="T:Microcharts.LegacyBarChart">
+             <summary>
+             ![chart](../images/Bar.png)
+            
+             A bar chart.
+             </summary>
+        </member>
+        <member name="M:Microcharts.LegacyBarChart.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Microcharts.LegacyBarChart"/> class.
+            </summary>
+        </member>
+        <member name="P:Microcharts.LegacyBarChart.BarAreaAlpha">
+            <summary>
+            Gets or sets the bar background area alpha.
+            </summary>
+            <value>The bar area alpha.</value>
+        </member>
+        <member name="P:Microcharts.LegacyBarChart.MinBarHeight">
+            <summary>
+            Get or sets the minimum height for a bar
+            </summary>
+            <value>The minium height of a bar.</value>
+        </member>
+        <member name="M:Microcharts.LegacyBarChart.DrawAreas(SkiaSharp.SKCanvas,SkiaSharp.SKPoint[],SkiaSharp.SKSize,System.Single,System.Single)">
+            <inheritdoc />
+        </member>
+        <member name="M:Microcharts.LegacyBarChart.DrawBars(SkiaSharp.SKCanvas,SkiaSharp.SKPoint[],SkiaSharp.SKSize,System.Single,System.Single)">
+            <summary>
+            Draws the value bars.
+            </summary>
+            <param name="canvas">The canvas.</param>
+            <param name="points">The points.</param>
+            <param name="itemSize">The item size.</param>
+            <param name="origin">The origin.</param>
+            <param name="headerHeight">The Header height.</param>
+        </member>
+        <member name="M:Microcharts.LegacyBarChart.DrawBarAreas(SkiaSharp.SKCanvas,SkiaSharp.SKPoint[],SkiaSharp.SKSize,System.Single)">
+            <summary>
+            Draws the bar background areas.
+            </summary>
+            <param name="canvas">The output canvas.</param>
+            <param name="points">The entry points.</param>
+            <param name="itemSize">The item size.</param>
+            <param name="headerHeight">The header height.</param>
+        </member>
+        <member name="T:Microcharts.LegacyLineChart">
+             <summary>
+             ![chart](../images/Line.png)
+            
+             Line chart.
+             </summary>
+        </member>
+        <member name="M:Microcharts.LegacyLineChart.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Microcharts.LineChart"/> class.
+            </summary>
+        </member>
+        <member name="P:Microcharts.LegacyLineChart.LineSize">
+            <summary>
+            Gets or sets the size of the line.
+            </summary>
+            <value>The size of the line.</value>
+        </member>
+        <member name="P:Microcharts.LegacyLineChart.LineMode">
+            <summary>
+            Gets or sets the line mode.
+            </summary>
+            <value>The line mode.</value>
+        </member>
+        <member name="P:Microcharts.LegacyLineChart.LineAreaAlpha">
+            <summary>
+            Gets or sets the alpha of the line area.
+            </summary>
+            <value>The line area alpha.</value>
+        </member>
+        <member name="P:Microcharts.LegacyLineChart.EnableYFadeOutGradient">
+            <summary>
+            Enables or disables a fade out gradient for the line area in the Y direction
+            </summary>
+            <value>The state of the fadeout gradient.</value>
+        </member>
+        <member name="M:Microcharts.LegacyLineChart.DrawAreas(SkiaSharp.SKCanvas,SkiaSharp.SKPoint[],SkiaSharp.SKSize,System.Single,System.Single)">
+            <inheritdoc />
+        </member>
+        <member name="T:Microcharts.LegacyPointChart">
+             <summary>
+             ![chart](../images/Point.png)
+            
+             Point chart.
+             </summary>
+        </member>
+        <member name="M:Microcharts.LegacyPointChart.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Microcharts.PointChart"/> class.
+            </summary>
+        </member>
+        <member name="P:Microcharts.LegacyPointChart.ShowYAxisText">
+            <summary>
+            Show Y Axis Text?
+            </summary>
+        </member>
+        <member name="P:Microcharts.LegacyPointChart.ShowYAxisLines">
+            <summary>
+            Show Y Axis Lines?
+            </summary>
+        </member>
+        <member name="P:Microcharts.LegacyPointChart.YAxisMaxTicks">
+            <summary>
+            Y Axis Max Ticks
+            </summary>
+        </member>
+        <member name="P:Microcharts.LegacyPointChart.YAxisPosition">
+            <summary>
+            Y Axis Position
+            </summary>
+        </member>
+        <member name="P:Microcharts.LegacyPointChart.YAxisTextPaint">
+            <summary>
+            Y Axis Paint
+            </summary>
+        </member>
+        <member name="P:Microcharts.LegacyPointChart.YAxisLinesPaint">
+            <summary>
+            Y Axis Paint
+            </summary>
+        </member>
+        <member name="P:Microcharts.LegacyPointChart.PointSize">
+            <summary>
+            Gets or sets the size of the point.
+            </summary>
+            <value>The size of the point.</value>
+        </member>
+        <member name="P:Microcharts.LegacyPointChart.PointMode">
+            <summary>
+            Gets or sets the point mode.
+            </summary>
+            <value>The point mode.</value>
+        </member>
+        <member name="P:Microcharts.LegacyPointChart.PointAreaAlpha">
+            <summary>
+            Gets or sets the point area alpha.
+            </summary>
+            <value>The point area alpha.</value>
+        </member>
+        <member name="P:Microcharts.LegacyPointChart.LabelOrientation">
+            <summary>
+            Gets or sets the text orientation of labels.
+            </summary>
+            <value>The label orientation.</value>
+        </member>
+        <member name="P:Microcharts.LegacyPointChart.ValueLabelOrientation">
+            <summary>
+            Gets or sets the text orientation of value labels.
+            </summary>
+            <value>The label orientation.</value>
+        </member>
+        <member name="M:Microcharts.LegacyPointChart.DrawLabels(SkiaSharp.SKCanvas,System.String[],SkiaSharp.SKPoint[],SkiaSharp.SKRect[],SkiaSharp.SKColor[],Microcharts.Orientation,System.Boolean,SkiaSharp.SKSize,System.Single)">
+            <summary>
+            draws the labels
+            </summary>
+            <param name="canvas"></param>
+            <param name="texts"></param>
+            <param name="points"></param>
+            <param name="sizes"></param>
+            <param name="colors"></param>
+            <param name="orientation"></param>
+            <param name="isTop"></param>
+            <param name="itemSize"></param>
+            <param name="height"></param>
+        </member>
+        <member name="M:Microcharts.LegacyPointChart.CalculateFooterHeaderHeight(SkiaSharp.SKRect[],Microcharts.Orientation)">
+            <summary>
+            Calculates the height of the footer.
+            </summary>
+            <returns>The footer height.</returns>
+            <param name="valueLabelSizes">Value label sizes.</param>
+            <param name="orientation">orientation of content</param>
+        </member>
+        <member name="M:Microcharts.LegacyPointChart.MeasureLabels(System.String[],SkiaSharp.SKPaint)">
+            <summary>
+            Measures the value labels.
+            </summary>
+            <returns>The value labels.</returns>
+        </member>
+        <member name="M:Microcharts.LegacyPointChart.MeasureLabel(System.String,SkiaSharp.SKPaint)">
+            <summary>
+            Measures the value label.
+            </summary>
+            <returns>The value label.</returns>
+        </member>
+        <member name="T:Microcharts.LineChart">
+             <summary>
+             ![chart](../images/LineSeries.png)
+            
+             A grouped bar chart.
+             </summary>
+        </member>
+        <member name="M:Microcharts.LineChart.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Microcharts.LineSeriesChart"/> class.
+            </summary>
+        </member>
+        <member name="P:Microcharts.LineChart.LineSize">
+            <summary>
+            Gets or sets the size of the line.
+            </summary>
+            <value>The size of the line.</value>
+        </member>
+        <member name="P:Microcharts.LineChart.LineMode">
+            <summary>
+            Gets or sets the line mode.
+            </summary>
+            <value>The line mode.</value>
+        </member>
+        <member name="P:Microcharts.LineChart.LineAreaAlpha">
+            <summary>
+            Gets or sets the alpha of the line area.
+            </summary>
+            <value>The line area alpha.</value>
+        </member>
+        <member name="P:Microcharts.LineChart.EnableYFadeOutGradient">
+            <summary>
+            Enables or disables a fade out gradient for the line area in the Y direction
+            </summary>
+            <value>The state of the fadeout gradient.</value>
+        </member>
+        <member name="M:Microcharts.LineChart.CalculateHeaderHeight(System.Collections.Generic.Dictionary{Microcharts.ChartEntry,SkiaSharp.SKRect})">
+            <inheritdoc/>
+        </member>
+        <member name="M:Microcharts.LineChart.DrawContent(SkiaSharp.SKCanvas,System.Int32,System.Int32)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Microcharts.LineChart.OnDrawContentEnd(SkiaSharp.SKCanvas,SkiaSharp.SKSize,System.Single,System.Collections.Generic.Dictionary{Microcharts.ChartEntry,SkiaSharp.SKRect})">
+            <inheritdoc/>
+        </member>
+        <member name="M:Microcharts.LineChart.DrawValueLabel(SkiaSharp.SKCanvas,System.Collections.Generic.Dictionary{Microcharts.ChartEntry,SkiaSharp.SKRect},System.Single,SkiaSharp.SKSize,SkiaSharp.SKSize,Microcharts.ChartEntry,System.Single,System.Single,System.Single,System.Single)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Microcharts.LineChart.DrawBar(Microcharts.ChartSerie,SkiaSharp.SKCanvas,System.Single,System.Single,SkiaSharp.SKSize,SkiaSharp.SKSize,System.Single,System.Single,System.Single,SkiaSharp.SKColor)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Microcharts.LineChart.DrawBarArea(SkiaSharp.SKCanvas,System.Single,SkiaSharp.SKSize,SkiaSharp.SKSize,SkiaSharp.SKColor,SkiaSharp.SKColor,System.Single,System.Single,System.Single,System.Single)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Microcharts.PieChart">
+             <summary>
+             ![chart](../images/Donut.png)
+            
+             Pie chart.
+             </summary>
+        </member>
+        <member name="M:Microcharts.PieChart.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Microcharts.PieChart"/> class.
+            </summary>
+        </member>
+        <member name="T:Microcharts.PointChart">
+             <summary>
+             ![chart](../images/BarSeries.png)
+            
+             A grouped bar chart.
+             </summary>
+        </member>
+        <member name="M:Microcharts.PointChart.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Microcharts.PointSeriesChart"/> class.
+            </summary>
+        </member>
+        <member name="P:Microcharts.PointChart.PointSize">
+            <summary>
+            Gets or sets the size of the point.
+            </summary>
+            <value>The size of the point.</value>
+        </member>
+        <member name="P:Microcharts.PointChart.PointMode">
+            <summary>
+            Gets or sets the point mode.
+            </summary>
+            <value>The point mode.</value>
+        </member>
+        <member name="P:Microcharts.PointChart.PointAreaAlpha">
+            <summary>
+            Gets or sets the point area alpha.
+            </summary>
+            <value>The point area alpha.</value>
+        </member>
+        <member name="M:Microcharts.PointChart.DrawValueLabel(SkiaSharp.SKCanvas,System.Collections.Generic.Dictionary{Microcharts.ChartEntry,SkiaSharp.SKRect},System.Single,SkiaSharp.SKSize,SkiaSharp.SKSize,Microcharts.ChartEntry,System.Single,System.Single,System.Single,System.Single)">
+            <inheritdoc />
+        </member>
+        <member name="M:Microcharts.PointChart.DrawBar(Microcharts.ChartSerie,SkiaSharp.SKCanvas,System.Single,System.Single,SkiaSharp.SKSize,SkiaSharp.SKSize,System.Single,System.Single,System.Single,SkiaSharp.SKColor)">
+            <inheritdoc />
+        </member>
+        <member name="M:Microcharts.PointChart.DrawBarArea(SkiaSharp.SKCanvas,System.Single,SkiaSharp.SKSize,SkiaSharp.SKSize,SkiaSharp.SKColor,SkiaSharp.SKColor,System.Single,System.Single,System.Single,System.Single)">
+            <inheritdoc />
+        </member>
+        <member name="T:Microcharts.RadarChart">
+             <summary>
+             ![chart](../images/Radar.png)
+            
+             A radar chart.
+             </summary>
+        </member>
+        <member name="P:Microcharts.RadarChart.LineSize">
+            <summary>
+            Gets or sets the size of the line.
+            </summary>
+            <value>The size of the line.</value>
+        </member>
+        <member name="P:Microcharts.RadarChart.BorderLineColor">
+            <summary>
+            Gets or sets the color of the border line.
+            </summary>
+            <value>The color of the border line.</value>
+        </member>
+        <member name="P:Microcharts.RadarChart.BorderLineSize">
+            <summary>
+            Gets or sets the size of the border line.
+            </summary>
+            <value>The size of the border line.</value>
+        </member>
+        <member name="P:Microcharts.RadarChart.PointMode">
+            <summary>
+            Gets or sets the point mode.
+            </summary>
+            <value>The point mode.</value>
+        </member>
+        <member name="P:Microcharts.RadarChart.PointSize">
+            <summary>
+            Gets or sets the size of the points.
+            </summary>
+            <value>The size of the point.</value>
+        </member>
+        <member name="P:Microcharts.RadarChart.ValueRange">
+            <inheritdoc />
+        </member>
+        <member name="M:Microcharts.RadarChart.GetPoint(System.Single,SkiaSharp.SKPoint,System.Single,System.Single)">
+            <summary>
+            Finds point coordinates of an entry.
+            </summary>
+            <returns>The point.</returns>
+            <param name="value">The value.</param>
+            <param name="center">The center.</param>
+            <param name="angle">The entry angle.</param>
+            <param name="radius">The radius.</param>
+        </member>
+        <member name="T:Microcharts.RadialGaugeChart">
+             <summary>
+             ![chart](../images/RadialGauge.png)
+            
+             Radial gauge chart.
+             </summary>
+        </member>
+        <member name="P:Microcharts.RadialGaugeChart.LineSize">
+            <summary>
+            Gets or sets the size of each gauge. If negative, then its will be calculated from the available space.
+            </summary>
+            <value>The size of the line.</value>
+        </member>
+        <member name="P:Microcharts.RadialGaugeChart.LineAreaAlpha">
+            <summary>
+            Gets or sets the gauge background area alpha.
+            </summary>
+            <value>The line area alpha.</value>
+        </member>
+        <member name="P:Microcharts.RadialGaugeChart.StartAngle">
+            <summary>
+            Gets or sets the start angle.
+            </summary>
+            <value>The start angle.</value>
+        </member>
+        <member name="P:Microcharts.RadialGaugeChart.ValueRange">
+            <inheritdoc />
+        </member>
+        <member name="T:Microcharts.SeriesChart">
+            <summary>
+            Base class for chart managing Series
+            </summary>
+        </member>
+        <member name="F:Microcharts.SeriesChart.series">
+            <summary>
+            internal series
+            </summary>
+        </member>
+        <member name="P:Microcharts.SeriesChart.Series">
+            <summary>
+            Gets or sets the Series
+            </summary>
+            <value>IEnumerable of <seealso cref="T:Microcharts.ChartSerie"/></value>
+        </member>
+        <member name="M:Microcharts.SeriesChart.UpdateSeries(System.Collections.Generic.IEnumerable{Microcharts.ChartSerie})">
+            <summary>
+            Method to update <see cref="T:Microcharts.SeriesChart.series"/> property.
+            </summary>
+            <param name="value">IEnumerable of <seealso cref="T:Microcharts.ChartSerie"/> to set.</param>
+        </member>
+        <member name="P:Microcharts.SeriesChart.Entries">
+            <summary>
+            Gets or Sets Entries
+            </summary>
+            <remarks>When entries is set, a default series of this entries is generated</remarks>
+            <value>IEnumerable of <seealso cref="T:Microcharts.ChartEntry"/></value>
+        </member>
+        <member name="P:Microcharts.SeriesChart.IsSeriesAutoGenerated">
+            <summary>
+            Indicate if the content of Series was auto-generated (from Entries)
+            </summary>
+            <value>Boolean indicate if Series was auto-generated</value>
+        </member>
+        <member name="M:Microcharts.SeriesChart.GenerateDefaultSerie(System.Collections.Generic.IEnumerable{Microcharts.ChartEntry})">
+            <summary>
+            Method called when Entries is set, for generate Series from Entries.
+            </summary>
+            <param name="value"></param>
+        </member>
+        <member name="T:Microcharts.SimpleChart">
+            <summary>
+            Base class of simple chart
+            </summary>
+        </member>
+        <member name="P:Microcharts.SimpleChart.Entries">
+            <summary>
+            Gets or Sets Entries
+            </summary>
+            <value>IEnumerable of <seealso cref="T:Microcharts.ChartEntry"/></value>
+        </member>
+        <member name="T:Microcharts.GraphPosition">
+            <summary>
+            Graph position option for the Donut chart
+            </summary>
+        </member>
+        <member name="F:Microcharts.GraphPosition.AutoFill">
+            <summary>
+            Auto fill the chart in the avaible area
+            </summary>
+        </member>
+        <member name="F:Microcharts.GraphPosition.Center">
+            <summary>
+            Center the chart
+            </summary>
+        </member>
+        <member name="T:Microcharts.LabelMode">
+            <summary>
+            Label display mode for the <seealso cref="T:Microcharts.DonutChart"/>
+            </summary>
+        </member>
+        <member name="F:Microcharts.LabelMode.None">
+            <summary>
+            Not displaying label
+            </summary>
+        </member>
+        <member name="F:Microcharts.LabelMode.LeftAndRight">
+            <summary>
+            Display an equaly number of label in the Left and Right of the chart
+            </summary>
+        </member>
+        <member name="F:Microcharts.LabelMode.RightOnly">
+            <summary>
+            Display all the label at the Right of the chart
+            </summary>
+        </member>
+        <member name="T:Microcharts.LineMode">
+            <summary>
+            Line drawing option
+            </summary>
+        </member>
+        <member name="F:Microcharts.LineMode.None">
+            <summary>
+            Not diplaying line
+            </summary>
+        </member>
+        <member name="F:Microcharts.LineMode.Spline">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:Microcharts.LineMode.Straight">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:Microcharts.Orientation">
+            <summary>
+            Visual object orientation
+            </summary>
+        </member>
+        <member name="F:Microcharts.Orientation.Default">
+            <summary>
+            Default orientation of the object
+            </summary>
+        </member>
+        <member name="F:Microcharts.Orientation.Horizontal">
+            <summary>
+            Horizontal orientation
+            </summary>
+        </member>
+        <member name="F:Microcharts.Orientation.Vertical">
+            <summary>
+            Vertical orientation
+            </summary>
+        </member>
+        <member name="T:Microcharts.PointMode">
+            <summary>
+            Point display mode
+            </summary>
+        </member>
+        <member name="F:Microcharts.PointMode.None">
+            <summary>
+            No point
+            </summary>
+        </member>
+        <member name="F:Microcharts.PointMode.Circle">
+            <summary>
+            Circle point
+            </summary>
+        </member>
+        <member name="F:Microcharts.PointMode.Square">
+            <summary>
+            Square point
+            </summary>
+        </member>
+        <member name="T:Microcharts.Position">
+            <summary>
+            Indicate a position for the Y axis
+            </summary>
+        </member>
+        <member name="F:Microcharts.Position.Left">
+            <summary>
+            Left position
+            </summary>
+        </member>
+        <member name="F:Microcharts.Position.Right">
+            <summary>
+            Right position
+            </summary>
+        </member>
+        <member name="T:Microcharts.SeriesLegendOption">
+            <summary>
+            Define the legend layout option of <see cref="T:Microcharts.AxisBasedChart"/> charts
+            </summary>
+        </member>
+        <member name="F:Microcharts.SeriesLegendOption.Top">
+            <summary>
+            Legend displayed on top of the chart
+            </summary>
+        </member>
+        <member name="F:Microcharts.SeriesLegendOption.Bottom">
+            <summary>
+            Legend displayed at the bottom of the chart
+            </summary>
+        </member>
+        <member name="F:Microcharts.SeriesLegendOption.None">
+            <summary>
+            No legend displayed
+            </summary>
+        </member>
+        <member name="T:Microcharts.ValueLabelOption">
+            <summary>
+            Define the value label layout option of <see cref="T:Microcharts.AxisBasedChart"/> charts
+            </summary>
+        </member>
+        <member name="F:Microcharts.ValueLabelOption.TopOfChart">
+            <summary>
+            Display value label on top of the chart
+            </summary>
+            <remarks>For <see cref="T:Microcharts.LineChart"/> only work for 1 serie. With multi-series filled, it's <seealso cref="F:Microcharts.ValueLabelOption.TopOfElement"/> that will be used</remarks>
+        </member>
+        <member name="F:Microcharts.ValueLabelOption.TopOfElement">
+            <summary>
+            Display value label on top of displayed element (e.g Bar or Point)
+            </summary>
+        </member>
+        <member name="F:Microcharts.ValueLabelOption.OverElement">
+            <summary>
+            Display value label over the displayed element (e.g Bar or Point)
+            </summary>
+        </member>
+        <member name="F:Microcharts.ValueLabelOption.None">
+            <summary>
+            Not display the value label
+            </summary>
+        </member>
+        <member name="M:Microcharts.CanvasExtensions.DrawPoint(SkiaSharp.SKCanvas,SkiaSharp.SKPoint,SkiaSharp.SKColor,System.Single,Microcharts.PointMode)">
+            <summary>
+            Draws the given point.
+            </summary>
+            <param name="canvas">The canvas.</param>
+            <param name="point">The point.</param>
+            <param name="color">The fill color.</param>
+            <param name="size">The point size.</param>
+            <param name="mode">The point mode.</param>
+        </member>
+        <member name="M:Microcharts.CanvasExtensions.DrawGradientLine(SkiaSharp.SKCanvas,SkiaSharp.SKPoint,SkiaSharp.SKColor,SkiaSharp.SKPoint,SkiaSharp.SKColor,System.Single)">
+            <summary>
+            Draws a line with a gradient stroke.
+            </summary>
+            <param name="canvas">The canvas.</param>
+            <param name="startPoint">The starting point.</param>
+            <param name="startColor">The starting color.</param>
+            <param name="endPoint">The end point.</param>
+            <param name="endColor">The end color.</param>
+            <param name="size">The stroke size.</param>
+        </member>
+        <member name="M:Microcharts.CanvasExtensions.DrawTextCenteredVertically(SkiaSharp.SKCanvas,System.String,SkiaSharp.SKPaint,SkiaSharp.SKPoint)">
+            <summary>
+            Draws text vertically aligned
+            </summary>
+            <param name="canvas">The canvas.</param>
+            <param name="text">The text to display</param>
+            <param name="paint">The paint to use for text and calculations</param>
+            <param name="point">The baseLine point where to vertically draw</param>
+            <remarks>https://stackoverflow.com/questions/27631736/meaning-of-top-ascent-baseline-descent-bottom-and-leading-in-androids-font</remarks>
+        </member>
+        <member name="M:Microcharts.CanvasExtensions.DrawTextCenteredVertically(SkiaSharp.SKCanvas,System.String,SkiaSharp.SKPaint,System.Single,System.Single)">
+            <summary>
+            Draws text vertically aligned
+            </summary>
+            <param name="canvas">The canvas.</param>
+            <param name="text">The text to display</param>
+            <param name="paint">The paint to use for text and calculations</param>
+            <param name="x">The baseLine point x where to vertically draw</param>
+            <param name="y">The baseLine point y where to vertically draw</param>
+            <remarks>https://stackoverflow.com/questions/27631736/meaning-of-top-ascent-baseline-descent-bottom-and-leading-in-androids-font</remarks>
+        </member>
+        <member name="M:Microcharts.CanvasExtensions.GetAbsolutePositionRect(System.Single,System.Single,SkiaSharp.SKRect,SkiaSharp.SKTextAlign)">
+            <summary>
+            Gets the absolute bounds of a given rectangle, aligned at a given position.
+            </summary>
+            <param name="x">The absolute x position.</param>
+            <param name="y">The absolute y position.</param>
+            <param name="bounds">The bounds of the rectangle.</param>
+            <param name="horizontalAlignment">The alignment of the rectangle, relative to x/y.</param>
+            <returns></returns>
+        </member>
+        <member name="T:Microcharts.DelayTimer">
+            <summary>
+            A timer based on Task.Delay.
+            </summary>
+        </member>
+        <member name="M:Microcharts.DelayTimer.Start(System.TimeSpan,System.Func{System.Boolean})">
+            <summary>
+            Start the loop with specified interval and step action. The loop stops as
+            soon that the step return false.
+            </summary>
+            <param name="interval">The interval.</param>
+            <param name="step">The step.</param>
+        </member>
+        <member name="M:Microcharts.DrawHelper.DrawYAxisText(SkiaSharp.SKPaint,Microcharts.Position,SkiaSharp.SKCanvas,System.Collections.Generic.IEnumerable{System.ValueTuple{System.String,SkiaSharp.SKPoint}})">
+            <summary>
+            Shows a Y axis
+            </summary>
+            <param name="yAxisTextPaint"></param>
+            <param name="yAxisPosition"></param>
+            <param name="canvas"></param>
+            <param name="intervals"></param>
+        </member>
+        <member name="M:Microcharts.DrawHelper.DrawYAxisLines(System.Single,SkiaSharp.SKPaint,SkiaSharp.SKCanvas,System.Collections.Generic.IEnumerable{SkiaSharp.SKRect})">
+            <summary>
+            Draws interval lines
+            </summary>
+            <param name="Margin"></param>
+            <param name="yAxisLinesPaint"></param>
+            <param name="canvas"></param>
+            <param name="intervals"></param>
+        </member>
+        <member name="M:Microcharts.MeasureHelper.MeasureTexts(System.String[],System.Single)">
+            <summary>
+            Measures the text values.
+            </summary>
+            <returns>The texts bounds.</returns>
+        </member>
+        <member name="M:Microcharts.MeasureHelper.MeasureTexts(System.String[],SkiaSharp.SKPaint)">
+            <summary>
+            Measures the text values.
+            </summary>
+            <returns>The texts bounds.</returns>
+        </member>
+        <member name="M:Microcharts.MeasureHelper.CalculateFooterHeaderHeight(System.Single,System.Single,SkiaSharp.SKRect[],Microcharts.Orientation)">
+            <summary>
+            Calculates the height of the header or footer.
+            </summary>
+            <returns>The header or footer height.</returns>
+            <param name="margin">the global margin of chart</param>
+            <param name="textSize">the text size</param>
+            <param name="textSizes">text sizes</param>
+            <param name="orientation">orientation of content</param>
+        </member>
+        <member name="T:Microcharts.NiceScale">
+            <summary>
+            to calculate axis numbers
+            https://stackoverflow.com/questions/8506881/nice-label-algorithm-for-charts-with-minimum-ticks?noredirect=1&amp;lq=1#answer-28284941
+            </summary>
+        </member>
+        <member name="M:Microcharts.NiceScale.Calculate(System.Double,System.Double,System.Int32,System.Double@,System.Double@,System.Double@,System.Double@)">
+            <summary>
+            Calculate axis numbers
+            </summary>
+            <param name="min"></param>
+            <param name="max"></param>
+            <param name="maxTicks"></param>
+            <param name="range"></param>
+            <param name="tickSpacing"></param>
+            <param name="niceMin"></param>
+            <param name="niceMax"></param>
+        </member>
+        <member name="T:Microcharts.Timer">
+            <summary>
+            A loop that executes an action.
+            </summary>
+        </member>
+        <member name="P:Microcharts.Timer.Create">
+            <summary>
+            Gets or sets a factory used to instanciate timers.
+            </summary>
+            <value>The factory function.</value>
+        </member>
+        <member name="T:Microcharts.InvalidatedWeakEventHandler`1">
+            <summary>
+            A lightweight proxy instance that will subscribe to a given event with a weak reference to the subscribed target.
+            If the subscriber is garbage collected, then only this WeakEventHandler will remain subscribed and keeped
+            in memory instead of the actual subscriber.
+            This could be considered as an acceptable solution in most cases.
+            </summary>
+        </member>
+        <member name="M:Microcharts.InvalidatedWeakEventHandler`1.#ctor(Microcharts.Chart,`0,System.Action{`0})">
+            <summary>
+            Initializes a new instance of the <see cref="T:Microcharts.InvalidatedWeakEventHandler`1"/> class.
+            </summary>
+            <param name="source">The source.</param>
+            <param name="target">The target.</param>
+            <param name="targetMethod">The target method.</param>
+        </member>
+        <member name="P:Microcharts.InvalidatedWeakEventHandler`1.IsAlive">
+            <summary>
+            Gets a value indicating whether this <see cref="T:Microcharts.InvalidateWeakEventHandler`1"/> is alive.
+            </summary>
+            <value><c>true</c> if is alive; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="M:Microcharts.InvalidatedWeakEventHandler`1.Subsribe">
+            <summary>
+            Subsribe this handler to the source.
+            </summary>
+        </member>
+        <member name="M:Microcharts.InvalidatedWeakEventHandler`1.Unsubscribe">
+            <summary>
+            Unsubscribe this handler from the source.
+            </summary>
+        </member>
+        <member name="M:Microcharts.InvalidatedWeakEventHandler`1.Dispose">
+            <summary>
+            Releases all resource used by the <see cref="T:Microcharts.InvalidatedWeakEventHandler`1"/> object.
+            </summary>
+            <remarks>Call <see cref="M:Microcharts.InvalidatedWeakEventHandler`1.Dispose"/> when you are finished using the
+            <see cref="T:Microcharts.InvalidatedWeakEventHandler`1"/>. The <see cref="M:Microcharts.InvalidatedWeakEventHandler`1.Dispose"/> method leaves the
+            <see cref="T:Microcharts.InvalidatedWeakEventHandler`1"/> in an unusable state. After calling
+            <see cref="M:Microcharts.InvalidatedWeakEventHandler`1.Dispose"/>, you must release all references to the
+            <see cref="T:Microcharts.InvalidatedWeakEventHandler`1"/> so the garbage collector can reclaim the memory
+            that the <see cref="T:Microcharts.InvalidatedWeakEventHandler`1"/> was occupying.</remarks>
+        </member>
+    </members>
+</doc>
